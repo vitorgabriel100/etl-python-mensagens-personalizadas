@@ -1,0 +1,6 @@
+id;nome;conta;cartao;saldo;limite_cartao;mensagem;data_processamento
+1;Ana Souza;0001-01;**** **** **** 1234;1250.75;3000;Olá, Ana! Continue acompanhando sua conta e utilizando nossos serviços para melhorar ainda mais sua organização financeira.;2026-05-19 10:00:00
+2;Carlos Lima;0001-02;**** **** **** 5678;320.40;1500;Olá, Carlos! Percebemos que seu saldo está baixo. Que tal organizar seus gastos da semana e acompanhar sua conta com mais frequência?;2026-05-19 10:00:00
+3;Mariana Alves;0001-03;**** **** **** 9012;5800.00;10000;Olá, Mariana! Você possui um bom limite disponível no cartão. Use seu crédito com planejamento para manter sua saúde financeira em dia.;2026-05-19 10:00:00
+4;João Pedro;0001-04;**** **** **** 3456;95.20;800;Olá, João! Percebemos que seu saldo está baixo. Que tal organizar seus gastos da semana e acompanhar sua conta com mais frequência?;2026-05-19 10:00:00
+5;Fernanda Rocha;0001-05;**** **** **** 7890;2100.90;5000;Olá, Fernanda! Você possui um bom limite disponível no cartão. Use seu crédito com planejamento para manter sua saúde financeira em dia.;2026-05-19 10:00:00
